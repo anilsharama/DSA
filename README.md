@@ -15,6 +15,7 @@ java
 | [0045-jump-game-ii](https://github.com/anilsharama/DSA/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/anilsharama/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/anilsharama/DSA/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anilsharama/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/anilsharama/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/anilsharama/DSA/tree/master/0189-rotate-array) |
@@ -38,6 +39,7 @@ java
 | [0015-3sum](https://github.com/anilsharama/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anilsharama/DSA/tree/master/0018-4sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anilsharama/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/anilsharama/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/anilsharama/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilsharama/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -48,6 +50,7 @@ java
 | ------- |
 | [0015-3sum](https://github.com/anilsharama/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anilsharama/DSA/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/anilsharama/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/anilsharama/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilsharama/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -274,4 +277,12 @@ java
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/anilsharama/DSA/tree/master/0039-combination-sum) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
