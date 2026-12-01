@@ -24,6 +24,7 @@ java
 | [0217-contains-duplicate](https://github.com/anilsharama/DSA/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anilsharama/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/anilsharama/DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/anilsharama/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/anilsharama/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anilsharama/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anilsharama/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -45,6 +46,7 @@ java
 | [0088-merge-sorted-array](https://github.com/anilsharama/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/anilsharama/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/anilsharama/DSA/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/anilsharama/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/anilsharama/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anilsharama/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/anilsharama/DSA/tree/master/0392-is-subsequence) |
