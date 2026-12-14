@@ -16,6 +16,7 @@ java
 | [0045-jump-game-ii](https://github.com/anilsharama/DSA/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/anilsharama/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/anilsharama/DSA/tree/master/0053-maximum-subarray) |
+| [0059-spiral-matrix-ii](https://github.com/anilsharama/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/anilsharama/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/anilsharama/DSA/tree/master/0088-merge-sorted-array) |
@@ -175,6 +176,7 @@ java
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/anilsharama/DSA/tree/master/0048-rotate-image) |
+| [0059-spiral-matrix-ii](https://github.com/anilsharama/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anilsharama/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/anilsharama/DSA/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/anilsharama/DSA/tree/master/0867-transpose-matrix) |
@@ -184,6 +186,7 @@ java
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/anilsharama/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/anilsharama/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/anilsharama/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/anilsharama/DSA/tree/master/0415-add-strings) |
