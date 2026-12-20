@@ -33,6 +33,7 @@ java
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anilsharama/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0566-reshape-the-matrix](https://github.com/anilsharama/DSA/tree/master/0566-reshape-the-matrix) |
 | [0598-range-addition-ii](https://github.com/anilsharama/DSA/tree/master/0598-range-addition-ii) |
+| [0705-design-hashset](https://github.com/anilsharama/DSA/tree/master/0705-design-hashset) |
 | [0867-transpose-matrix](https://github.com/anilsharama/DSA/tree/master/0867-transpose-matrix) |
 | [0892-surface-area-of-3d-shapes](https://github.com/anilsharama/DSA/tree/master/0892-surface-area-of-3d-shapes) |
 | [0896-monotonic-array](https://github.com/anilsharama/DSA/tree/master/0896-monotonic-array) |
@@ -77,6 +78,7 @@ java
 | [0268-missing-number](https://github.com/anilsharama/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilsharama/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anilsharama/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0705-design-hashset](https://github.com/anilsharama/DSA/tree/master/0705-design-hashset) |
 | [3945-digit-frequency-score](https://github.com/anilsharama/DSA/tree/master/3945-digit-frequency-score) |
 ## Binary Search
 |  |
@@ -231,6 +233,7 @@ java
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/anilsharama/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0705-design-hashset](https://github.com/anilsharama/DSA/tree/master/0705-design-hashset) |
 ## Tree
 |  |
 | ------- |
@@ -263,6 +266,7 @@ java
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/anilsharama/DSA/tree/master/0208-implement-trie-prefix-tree) |
+| [0705-design-hashset](https://github.com/anilsharama/DSA/tree/master/0705-design-hashset) |
 ## Number Theory
 |  |
 | ------- |
@@ -307,4 +311,8 @@ java
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/anilsharama/DSA/tree/master/0075-sort-colors) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/anilsharama/DSA/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
