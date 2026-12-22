@@ -282,6 +282,7 @@ java
 ## Database
 |  |
 | ------- |
+| [0177-nth-highest-salary](https://github.com/anilsharama/DSA/tree/master/0177-nth-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/anilsharama/DSA/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/anilsharama/DSA/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/anilsharama/DSA/tree/master/0511-game-play-analysis-i) |
